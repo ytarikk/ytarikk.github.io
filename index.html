@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="fr" data-lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tarik Yessaad Portfolio</title>
+<meta name="description" content="Tarik Yessaad – élève ingénieur en informatique (ESAIP), réseaux et cybersécurité. Engineering student in networks and cybersecurity.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a0d18);--ink:light-dark(#0b0d12,#e9ecf7);--soft:light-dark(#4a5268,#a6aec6);--pale:light-dark(#eef2ff,#10162e);--line:light-dark(#dbe1f3,#252f57);--cob:light-dark(#1240e0,#6a8cff);--card:light-dark(#ffffff,#0f1529);--deep:light-dark(#0b2aa8,#0b1a66);--hi:light-dark(#1240e0,#1838c8)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:76px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.num{font-family:"Space Grotesk",Inter,system-ui,sans-serif;letter-spacing:-.02em;line-height:1.1;margin:0}
+h2{font-size:clamp(28px,3.4vw,40px);font-weight:600;text-wrap:balance}
+h3{font-size:18px;font-weight:600}
+a{color:var(--cob)}
+.wrap{max-width:1200px;margin:0 auto}
+.band{padding:clamp(48px,6vw,88px) max(5vw,16px)}
+.alt{background:var(--pale)}
+.ic{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+html[data-lang=fr] .en,html[data-lang=en] .fr{display:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-net" viewBox="0 0 24 24"><circle cx="12" cy="5" r="2.5"/><circle cx="5" cy="19" r="2.5"/><circle cx="19" cy="19" r="2.5"/><path d="M12 7.5v4M12 11.5L6.8 17M12 11.5l5.2 5.5"/></symbol>
+  <symbol id="i-srv" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="7" rx="1.5"/><rect x="4" y="14" width="16" height="7" rx="1.5"/><path d="M8 6.5h.01M8 17.5h.01M12 6.5h5M12 17.5h5"/></symbol>
+  <symbol id="i-shd" viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></symbol>
+  <symbol id="i-code" viewBox="0 0 24 24"><path d="M8 8l-4 4 4 4M16 8l4 4-4 4M13.5 5l-3 14"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></symbol>
+  <symbol id="i-web" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></symbol>
+  <symbol id="i-grid" viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7" rx="1"/><rect x="13" y="4" width="7" height="7" rx="1"/><rect x="4" y="13" width="7" height="7" rx="1"/><path d="M16.5 13v7M13 16.5h7"/></symbol>
+  <symbol id="i-git" viewBox="0 0 24 24"><circle cx="6" cy="6" r="2.5"/><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="9" r="2.5"/><path d="M6 8.5v7M18 11.5c0 4-6 3-10.5 5"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></symbol>
+  <symbol id="i-in" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10.5V17M8 7.2v.01M12 17v-3.8a2.2 2.2 0 014.4 0V17M12 10.5V17"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.5-7-11a7 7 0 0114 0c0 4.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+  <symbol id="i-cap" viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2.5 9 2.5 12 0v-5"/></symbol>
+  <symbol id="i-brief" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5h6v2M3 13h18"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-8-5-8-11a4.5 4.5 0 018-2.5A4.5 4.5 0 0120 9c0 6-8 11-8 11z"/></symbol>
+  <symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="M8.5 14L7 21l5-3 5 3-1.5-7"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></symbol>
+  <symbol id="i-lang" viewBox="0 0 24 24"><path d="M4 5h9M8.5 3v2M6 5c.5 3 2.5 5.5 5.5 7M11 5c-.5 3-3 6-7 8M13 21l4-10 4 10M14.5 17.5h5"/></symbol>
+</svg>
+
+<style>
+.top{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top .in{display:flex;align-items:center;gap:16px;padding:10px max(5vw,16px);max-width:1300px;margin:0 auto}
+.brand{display:flex;align-items:center;gap:10px;font:600 17px "Space Grotesk",Inter,sans-serif;color:var(--ink);text-decoration:none;white-space:nowrap}
+.mono{display:grid;place-items:center;width:34px;height:34px;border-radius:9px;background:var(--hi);color:#fff;font:700 14px "Space Grotesk",sans-serif}
+.nav{display:flex;gap:2px;overflow-x:auto;flex:1;justify-content:center;scrollbar-width:none}
+.nav a{flex:none;color:var(--soft);text-decoration:none;font-size:14px;font-weight:500;padding:8px 12px;border-radius:7px;transition:color .2s,background .2s}
+.nav a:hover{color:var(--ink);background:var(--pale)}
+.lang{display:flex;background:var(--pale);border:1px solid var(--line);border-radius:10px;padding:3px;gap:2px;flex:none}
+.lang button{display:flex;align-items:center;gap:7px;border:0;background:none;color:var(--soft);font:600 13px Inter,sans-serif;padding:6px 10px;border-radius:7px;cursor:pointer;min-height:36px;transition:background .2s,color .2s}
+.lang button svg{width:22px;height:15px;border-radius:3px;box-shadow:0 0 0 1px rgba(0,0,0,.12)}
+.lang button[aria-pressed=true]{background:var(--card);color:var(--ink);box-shadow:0 1px 3px rgba(10,20,60,.15)}
+:focus-visible{outline:2px solid var(--cob);outline-offset:2px}
+@media(max-width:820px){.nav{display:none}.brand{flex:1}}
+</style>
+<header class="top">
+  <div class="in">
+    <a class="brand" href="#accueil"><span class="mono">TY</span>Tarik Yessaad</a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#profil"><span class="fr">Profil</span><span class="en">About</span></a>
+      <a href="#competences"><span class="fr">Compétences</span><span class="en">Skills</span></a>
+      <a href="#projets"><span class="fr">Projets</span><span class="en">Projects</span></a>
+      <a href="#parcours"><span class="fr">Formation</span><span class="en">Education</span></a>
+      <a href="#experiences"><span class="fr">Expériences</span><span class="en">Experience</span></a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="lang" role="group" aria-label="Langue / Language">
+      <button type="button" id="btn-fr" data-set="fr" aria-pressed="true" title="Français"><svg viewBox="0 0 3 2" aria-hidden="true"><rect width="1" height="2" fill="#002395"/><rect x="1" width="1" height="2" fill="#fff"/><rect x="2" width="1" height="2" fill="#ED2939"/></svg>FR</button>
+      <button type="button" id="btn-en" data-set="en" aria-pressed="false" title="English"><svg viewBox="0 0 60 30" preserveAspectRatio="none" aria-hidden="true"><clipPath id="uk"><path d="M30,15 h30 v15 z v15 h-30 z h-30 v-15 z v-15 h30 z"/></clipPath><rect width="60" height="30" fill="#012169"/><path d="M0,0 L60,30 M60,0 L0,30" stroke="#fff" stroke-width="6"/><path d="M0,0 L60,30 M60,0 L0,30" clip-path="url(#uk)" stroke="#C8102E" stroke-width="4"/><path d="M30,0 v30 M0,15 h60" stroke="#fff" stroke-width="10"/><path d="M30,0 v30 M0,15 h60" stroke="#C8102E" stroke-width="6"/></svg>EN</button>
+    </div>
+  </div>
+</header>
+
+<style>
+.hero{position:relative;color:#fff;background:linear-gradient(135deg,#0b2aa8,#1240e0 60%,#1f55f0);padding:clamp(44px,6vw,80px) max(5vw,16px) clamp(110px,10vw,140px);overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.16) 1px,transparent 1.4px);background-size:22px 22px;mask-image:linear-gradient(90deg,transparent,#000 70%);-webkit-mask-image:linear-gradient(90deg,transparent,#000 70%)}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:40px;align-items:center}
+.hello{font-size:17px;color:#c9d6ff;margin:0 0 10px}
+.hero h1{font-size:clamp(46px,6.4vw,80px);font-weight:700;line-height:.98;letter-spacing:-.035em}
+.role{font-size:clamp(17px,1.7vw,20px);margin:18px 0 0;color:#e1e8ff;max-width:34em}
+.seek{display:flex;gap:12px;align-items:flex-start;margin-top:26px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);border-radius:12px;padding:14px 16px;font-size:15px;max-width:34em}
+.seek b{display:block;font-weight:600;font-size:16px}
+.dot{width:10px;height:10px;margin-top:7px;border-radius:50%;background:#4ef29a;box-shadow:0 0 0 0 rgba(78,242,154,.6);animation:ping 2.2s ease-out infinite;flex:none}
+@keyframes ping{70%{box-shadow:0 0 0 9px rgba(78,242,154,0)}100%{box-shadow:0 0 0 0 rgba(78,242,154,0)}}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:46px;padding:0 20px;border-radius:10px;font:600 15px Inter,sans-serif;text-decoration:none;cursor:pointer;border:1px solid transparent;white-space:nowrap;transition:transform .2s,background .2s}
+.btn:hover{transform:translateY(-1px)}
+.btn.w{background:#fff;color:#0b2aa8}
+.btn.o{border-color:rgba(255,255,255,.5);color:#fff;background:rgba(255,255,255,.06)}
+.btn.o:hover{background:rgba(255,255,255,.15)}
+.fig{position:relative;min-height:400px}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.fig text{font-family:Inter,sans-serif}
+.link{stroke:rgba(255,255,255,.55);stroke-width:1.6;stroke-dasharray:4 7;animation:flow 1.4s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-22}}
+@media(max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.fig{min-height:420px}}
+</style>
+<section class="hero" id="accueil">
+  <div class="wrap">
+    <div>
+      <p class="hello"><span class="fr">Portfolio · Réseaux &amp; cybersécurité</span><span class="en">Portfolio · Networks &amp; cybersecurity</span></p>
+      <h1>Tarik<br>Yessaad</h1>
+      <p class="role">
+        <span class="fr">Élève ingénieur en informatique à l'ESAIP, je prépare les certifications CCNA et CEH pour le printemps 2027.</span>
+        <span class="en">Computer engineering student at ESAIP, preparing for the CCNA and CEH certifications in spring 2027.</span>
+      </p>
+      <div class="seek"><span class="dot" aria-hidden="true"></span>
+        <span><span class="fr"><b>Recherche un stage à l'étranger</b>8 semaines minimum, à partir de mi-juin 2027</span><span class="en"><b>Looking for an internship abroad</b>8 weeks minimum, from mid-June 2027</span></span>
+      </div>
+      <div class="acts">
+        <a class="btn w" href="mailto:tarik.ysd@gmail.com"><svg class="ic"><use href="#i-mail"/></svg><span class="fr">Me contacter</span><span class="en">Contact me</span></a>
+        <a class="btn o" href="https://www.linkedin.com/in/tarik-yessaad-03ba90360/" target="_blank" rel="noopener"><svg class="ic"><use href="#i-in"/></svg>LinkedIn</a>
+        <a class="btn o" href="https://github.com/ytarikk" target="_blank" rel="noopener"><svg class="ic"><use href="#i-git"/></svg>GitHub</a>
+      </div>
+    </div>
+    <div class="fig" id="topo"><svg id="topo-svg" role="img" aria-label="Domaines de compétences / Skill domains"></svg></div>
+  </div>
+</section>
+
+<style>
+.kpis{position:relative;z-index:2;margin:-76px auto 0;padding:0 max(5vw,16px)}
+.kgrid{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 22px;box-shadow:0 10px 30px -18px rgba(11,42,168,.45)}
+.kpi .num{font-size:clamp(28px,2.8vw,36px);font-weight:700;color:var(--cob);white-space:nowrap}
+.kpi .num small{font-size:.5em;color:var(--soft);font-weight:600}
+.kpi p{margin:6px 0 0;font-size:14px;color:var(--soft);line-height:1.45}
+@media(max-width:900px){.kgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.kgrid{gap:10px}.kpi{padding:16px}.kpi .num{font-size:22px;white-space:normal}}
+</style>
+<div class="kpis" aria-label="Chiffres clés">
+  <div class="kgrid">
+    <div class="kpi"><div class="num">915<small>/990</small></div><p><span class="fr">Score TOEIC obtenu en septembre 2026</span><span class="en">TOEIC score, September 2026</span></p></div>
+    <div class="kpi"><div class="num">CCNA · CEH</div><p><span class="fr">Certifications visées au printemps 2027</span><span class="en">Certifications planned for spring 2027</span></p></div>
+    <div class="kpi"><div class="num">Erasmus</div><p><span class="fr">Semestre en Pologne, cours en anglais</span><span class="en">Semester in Poland, taught in English</span></p></div>
+    <div class="kpi"><div class="num">3 <span class="fr">ans</span><span class="en">yrs</span></div><p><span class="fr">Arbitre officiel de football, 2022–2025</span><span class="en">Official football referee, 2022–2025</span></p></div>
+  </div>
+</div>
+
+<style>
+.two{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.5fr);gap:28px 64px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;color:var(--cob);font-weight:600;font-size:15px;margin-bottom:12px}
+.lead p{margin:0 0 16px;max-width:66ch;color:var(--soft)}
+.lead p:first-child{font-size:19px;color:var(--ink);line-height:1.55}
+.vals{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:22px}
+.val{border:1px solid var(--line);border-radius:12px;padding:14px 16px;background:var(--card)}
+.val b{display:block;font:600 15px "Space Grotesk",Inter,sans-serif}
+.val span{font-size:14px;color:var(--soft)}
+@media(max-width:820px){.two{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.vals{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="profil">
+  <div class="wrap two">
+    <div>
+      <div class="eyebrow"><svg class="ic"><use href="#i-user"/></svg><span class="fr">Profil</span><span class="en">About</span></div>
+      <h2><span class="fr">La sécurité, côté technique et côté humain</span><span class="en">Security, on the technical and the human side</span></h2>
+    </div>
+    <div class="lead">
+      <p class="fr">Élève ingénieur en informatique à l'ESAIP, je me spécialise en réseaux et en cybersécurité. J'ai conçu et déployé une infrastructure Windows Server avec Active Directory, je m'entraîne régulièrement sur TryHackMe et je prépare les certifications CCNA et CEH.</p>
+      <p class="en">I am a computer engineering student at ESAIP, specialising in networks and cybersecurity. I designed and deployed a Windows Server infrastructure with Active Directory, I train regularly on TryHackMe, and I am preparing for the CCNA and CEH certifications.</p>
+      <p class="fr">Pour moi, une bonne sécurité repose autant sur les personnes que sur la technique. En bénévolat, j'ai animé des ateliers de sensibilisation pour des seniors et accompagné une vingtaine d'enfants dans leur scolarité : j'y ai appris à expliquer simplement et à instaurer la confiance. Mon semestre Erasmus en Pologne m'a habitué à travailler en anglais dans un contexte international.</p>
+      <p class="en">I believe good security depends on people as much as on technology. As a volunteer, I ran awareness workshops for seniors and supported around twenty children with their schoolwork, which taught me to explain things simply and to build trust. My Erasmus semester in Poland got me used to working in English in an international setting.</p>
+      <div class="vals">
+        <div class="val"><b><span class="fr">Sang-froid</span><span class="en">Composure</span></b><span class="fr">3 ans de décisions rapides en arbitrage</span><span class="en">3 years of fast calls as a referee</span></div>
+        <div class="val"><b><span class="fr">Pédagogie</span><span class="en">Teaching</span></b><span class="fr">Sensibilisation au phishing et aux arnaques</span><span class="en">Phishing and scam awareness sessions</span></div>
+        <div class="val"><b>International</b><span class="fr">Erasmus, anglais professionnel</span><span class="en">Erasmus, professional English</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.grid4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:32px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;transition:transform .25s,box-shadow .25s,border-color .25s}
+.card:hover{transform:translateY(-3px);box-shadow:0 14px 30px -20px rgba(11,42,168,.5);border-color:color-mix(in srgb,var(--cob) 35%,var(--line))}
+.sk{padding:22px}
+.tile{display:grid;place-items:center;width:44px;height:44px;border-radius:11px;background:var(--pale);color:var(--cob);margin-bottom:14px;border:1px solid var(--line)}
+.sk h3{margin-bottom:12px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:0;padding:0;list-style:none}
+.tags li{font-size:13.5px;padding:4px 10px;border-radius:999px;background:var(--pale);border:1px solid var(--line);color:var(--ink)}
+.soft{margin-top:16px;padding:24px;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px 40px}
+.soft h3{display:flex;align-items:center;gap:10px;margin-bottom:14px}
+.soft h3 .ic{color:var(--cob)}
+.lv{display:grid;gap:12px}
+.lrow{display:grid;grid-template-columns:7.5em minmax(0,1fr) auto;gap:12px;align-items:center;font-size:15px}
+.bar{height:8px;border-radius:99px;background:var(--pale);border:1px solid var(--line);overflow:hidden}
+.bar i{display:block;height:100%;background:var(--cob);border-radius:99px}
+.lrow .l{color:var(--soft);font-size:14px;white-space:nowrap;text-align:right}
+@media(max-width:1000px){.grid4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.grid4,.soft{grid-template-columns:minmax(0,1fr)}.lrow{grid-template-columns:6.5em minmax(0,1fr) auto}}
+</style>
+<section class="band alt" id="competences">
+  <div class="wrap">
+    <div class="eyebrow"><svg class="ic"><use href="#i-grid"/></svg><span class="fr">Compétences</span><span class="en">Skills</span></div>
+    <h2><span class="fr">Une base solide, du réseau à l'applicatif</span><span class="en">A solid base, from network to application</span></h2>
+    <div class="grid4" id="skills"></div>
+    <div class="card soft">
+      <div>
+        <h3><svg class="ic"><use href="#i-user"/></svg><span class="fr">Savoir-être</span><span class="en">Soft skills</span></h3>
+        <ul class="tags" id="softs"></ul>
+      </div>
+      <div>
+        <h3><svg class="ic"><use href="#i-lang"/></svg><span class="fr">Langues</span><span class="en">Languages</span></h3>
+        <div class="lv">
+          <div class="lrow"><span><span class="fr">Français</span><span class="en">French</span></span><span class="bar"><i style="width:100%"></i></span><span class="l"><span class="fr">Maternelle</span><span class="en">Native</span></span></div>
+          <div class="lrow"><span><span class="fr">Arabe</span><span class="en">Arabic</span></span><span class="bar"><i style="width:100%"></i></span><span class="l"><span class="fr">Maternelle</span><span class="en">Native</span></span></div>
+          <div class="lrow"><span><span class="fr">Anglais</span><span class="en">English</span></span><span class="bar"><i style="width:85%"></i></span><span class="l">TOEIC 915</span></div>
+          <div class="lrow"><span><span class="fr">Espagnol</span><span class="en">Spanish</span></span><span class="bar"><i style="width:50%"></i></span><span class="l">B1</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.pgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:32px}
+.pj{padding:22px;display:flex;flex-direction:column;gap:8px}
+.pj .head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:6px}
+.pj .head .tile{margin:0}
+.pj .ctx{font-size:13px;color:var(--soft);text-align:right}
+.pj p{margin:0 0 8px;font-size:15px;color:var(--soft)}
+.pj .tags{margin-top:auto}
+.pj .tags li{font-size:13px}
+.gh{border-style:dashed;background:transparent}
+.gh:hover{transform:none;box-shadow:none}
+.badge{display:inline-flex;align-items:center;gap:7px;font:600 13px Inter,sans-serif;padding:5px 11px;border-radius:999px;background:var(--pale);border:1px solid var(--line);color:var(--cob);white-space:nowrap}
+.badge::before{content:"";width:7px;height:7px;border-radius:50%;background:#f5a524}
+@media(max-width:1000px){.pgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.pgrid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="projets">
+  <div class="wrap">
+    <div class="eyebrow"><svg class="ic"><use href="#i-code"/></svg><span class="fr">Projets</span><span class="en">Projects</span></div>
+    <h2><span class="fr">Ce que j'ai construit et testé</span><span class="en">What I have built and tested</span></h2>
+    <div class="pgrid" id="projects"></div>
+  </div>
+</section>
+
+<style>
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 56px}
+.cols h2{display:flex;align-items:center;gap:12px;font-size:clamp(24px,2.6vw,30px)}
+.cols h2 .tile{margin:0}
+.tl{list-style:none;margin:26px 0 0;padding:0;position:relative}
+.tl::before{content:"";position:absolute;left:6px;top:8px;bottom:8px;width:2px;background:var(--line)}
+.tl>li{position:relative;padding:0 0 26px 32px}
+.tl>li:last-child{padding-bottom:0}
+.tl>li::before{content:"";position:absolute;left:0;top:5px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--cob)}
+.alt .tl>li::before{background:var(--pale)}
+.when{display:inline-block;font:600 13px Inter,sans-serif;color:var(--cob);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:2px 10px;margin-bottom:8px;white-space:nowrap}
+.tl h3{margin-bottom:3px}
+.tl .org{color:var(--soft);font-size:15px;margin:0 0 8px}
+.tl ul{margin:0;padding-left:18px;font-size:15px;color:var(--soft)}
+.tl ul li{padding-bottom:3px}
+@media(max-width:820px){.cols{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band alt" id="parcours">
+  <div class="wrap cols">
+    <div>
+      <h2><span class="tile"><svg class="ic"><use href="#i-cap"/></svg></span><span class="fr">Formation</span><span class="en">Education</span></h2>
+      <ol class="tl" id="edu"></ol>
+    </div>
+    <div>
+      <h2><span class="tile"><svg class="ic"><use href="#i-award"/></svg></span>Certifications</h2>
+      <ol class="tl" id="certs"></ol>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="experiences">
+  <div class="wrap cols">
+    <div>
+      <h2><span class="tile"><svg class="ic"><use href="#i-brief"/></svg></span><span class="fr">Expériences</span><span class="en">Work experience</span></h2>
+      <ol class="tl" id="jobs"></ol>
+    </div>
+    <div>
+      <h2><span class="tile"><svg class="ic"><use href="#i-heart"/></svg></span><span class="fr">Bénévolat</span><span class="en">Volunteering</span></h2>
+      <ol class="tl" id="vol"></ol>
+    </div>
+  </div>
+</section>
+
+<style>
+.contact{position:relative;overflow:hidden;color:#fff;background:linear-gradient(135deg,#0b2aa8,#1240e0)}
+.contact::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.14) 1px,transparent 1.4px);background-size:22px 22px;mask-image:linear-gradient(270deg,transparent,#000 80%);-webkit-mask-image:linear-gradient(270deg,transparent,#000 80%)}
+.cgrid{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:32px 64px;align-items:center}
+.contact h2{color:#fff;font-size:clamp(32px,4vw,48px)}
+.contact p{color:#dbe4ff;margin:16px 0 0;max-width:44ch;font-size:17px}
+.rows{display:grid;gap:10px}
+.row{display:grid;grid-template-columns:40px minmax(0,1fr) auto;gap:14px;align-items:center;padding:12px 14px;border:1px solid rgba(255,255,255,.22);border-radius:12px;background:rgba(255,255,255,.08)}
+.row .ri{display:grid;place-items:center;width:40px;height:40px;border-radius:10px;background:rgba(255,255,255,.14)}
+.row .k{display:block;font-size:13px;color:#c3d0ff}
+.row .v{font-weight:600;overflow-wrap:anywhere;color:#fff;text-decoration:none}
+.row a.v:hover{text-decoration:underline}
+.row .btn{min-height:40px;padding:0 14px;font-size:14px}
+.soon{display:inline-flex;align-items:center;gap:7px;font:600 13px Inter,sans-serif;padding:4px 11px;border-radius:999px;border:1px solid rgba(255,255,255,.45);white-space:nowrap}
+.soon::before{content:"";width:7px;height:7px;border-radius:50%;background:#f5a524}
+@media(max-width:820px){.cgrid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:440px){.row{grid-template-columns:40px minmax(0,1fr)}.row .btn{grid-column:2;justify-self:start}}
+footer{padding:22px max(5vw,16px);font-size:14px;color:var(--soft);border-top:1px solid var(--line)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+</style>
+<section class="band contact" id="contact">
+  <div class="wrap cgrid">
+    <div>
+      <h2><span class="fr">Travaillons ensemble</span><span class="en">Let's work together</span></h2>
+      <p><span class="fr">Disponible pour un stage de 8 semaines minimum à l'étranger à partir de mi-juin 2027, en réseaux ou en cybersécurité. Je réponds en français comme en anglais.</span><span class="en">Available for an internship abroad of at least 8 weeks from mid-June 2027, in networking or cybersecurity. I reply in English or French.</span></p>
+    </div>
+    <div class="rows">
+      <div class="row"><span class="ri"><svg class="ic"><use href="#i-mail"/></svg></span><span><span class="k">E-mail</span><a class="v" href="mailto:tarik.ysd@gmail.com">tarik.ysd@gmail.com</a></span><button class="btn w" type="button" id="copy"><span class="fr">Copier</span><span class="en">Copy</span></button></div>
+      <div class="row"><span class="ri"><svg class="ic"><use href="#i-in"/></svg></span><span><span class="k">LinkedIn</span><a class="v" href="https://www.linkedin.com/in/tarik-yessaad-03ba90360/" target="_blank" rel="noopener">linkedin.com/in/tarik-yessaad</a></span><span></span></div>
+      <div class="row" id="gh-row"><span class="ri"><svg class="ic"><use href="#i-git"/></svg></span><span><span class="k">GitHub</span><span class="soon"><span class="fr">En préparation</span><span class="en">Coming soon</span></span></span><span></span></div>
+      <div class="row"><span class="ri"><svg class="ic"><use href="#i-pin"/></svg></span><span><span class="k"><span class="fr">Localisation</span><span class="en">Location</span></span><span class="v"><span class="fr">France · mobile à l'international</span><span class="en">France · open to relocation abroad</span></span></span><span></span></div>
+    </div>
+  </div>
+</section>
+<footer><div class="wrap"><span>© 2026 Tarik Yessaad</span><span><span class="fr">Portfolio disponible en français et en anglais</span><span class="en">Portfolio available in English and French</span></span></div></footer>
+
+<script>
+{
+/* Adresse du profil GitHub. Laisser vide = "En préparation". */
+const GITHUB = "https://github.com/ytarikk";
+
+const T = (fr, en) => '<span class="fr">' + fr + '</span><span class="en">' + en + '</span>';
+const tr = s => s.includes('|') ? T(...s.split('|')) : s;
+const tags = a => '<ul class="tags">' + a.map(x => '<li>' + tr(x) + '</li>').join('') + '</ul>';
+const icon = id => '<svg class="ic"><use href="#' + id + '"/></svg>';
+
+const domains = [
+  {fr:'Réseaux', en:'Networking', ic:'i-net', tools:['Cisco Packet Tracer','Wireshark','CCNA 1 & 2']},
+  {fr:'Systèmes', en:'Systems', ic:'i-srv', tools:['Windows Server','Active Directory','GPO','Linux','Docker','Git']},
+  {fr:'Sécurité', en:'Security', ic:'i-shd', tools:['Kali Linux','Nmap','Hydra','Hashcat','John the Ripper','Honeypots']},
+  {fr:'Dév & données', en:'Dev & data', ic:'i-code', tools:['Java','Python','PHP/JS','SQL','Oracle','MongoDB']}
+];
+
+const skills = [
+  {fr:'Réseaux', en:'Networking', ic:'i-net', items:['Cisco Packet Tracer','Programme CCNA 1 & 2|CCNA 1 & 2 curriculum','Wireshark','Analyse de trafic|Traffic analysis']},
+  {fr:'Systèmes & DevOps', en:'Systems & DevOps', ic:'i-srv', items:['Windows Server','Active Directory','GPO','Linux / Ubuntu','Virtualisation|Virtualisation','Docker','Git / GitHub']},
+  {fr:'Sécurité', en:'Security', ic:'i-shd', items:['Kali Linux','Nmap','Hydra','John the Ripper','Hashcat','Honeypots','TryHackMe','Programme CEH|CEH curriculum','Sensibilisation|Security awareness']},
+  {fr:'Développement & données', en:'Development & data', ic:'i-code', items:['Java','Python (ML)','C++','PHP','JavaScript','HTML/CSS','Spring Boot','API REST|REST APIs','Android Studio','SQL','MySQL / MariaDB','Oracle','MongoDB','UML','MATLAB']}
+];
+document.getElementById('skills').innerHTML = skills.map(g =>
+  '<div class="card sk"><div class="tile">' + icon(g.ic) + '</div><h3>' + T(g.fr, g.en) + '</h3>' + tags(g.items) + '</div>').join('');
+
+const softs = ['Gestion du stress|Stress management','Gestion des conflits|Conflict management','Prise de décision|Decision-making','Pédagogie|Teaching','Vulgarisation|Explaining simply','Prise de parole en public|Public speaking','Travail en équipe|Teamwork','Leadership|Leadership','Adaptabilité|Adaptability','Rigueur|Rigour','Gestion de projet (Scrum, agile)|Project management (Scrum, agile)'];
+document.getElementById('softs').innerHTML = softs.map(s => '<li>' + tr(s) + '</li>').join('');
+
+const projects = [
+  {ic:'i-srv', fr:'Infrastructure Windows Server', en:'Windows Server infrastructure', ctx:T('Projet d\'école · ESAIP','School project · ESAIP'),
+   d:T('Conception et déploiement d\'une infrastructure Windows Server avec Active Directory et stratégies de groupe.','Designed and deployed a Windows Server infrastructure with Active Directory and Group Policy.'), t:['Windows Server','AD DS','GPO']},
+  {ic:'i-shd', fr:'Labs de sécurité offensive', en:'Offensive security labs', ctx:'ESAIP · VIZJA · TryHackMe',
+   d:T('Reconnaissance, cassage de mots de passe et attaques par force brute en environnement de test, mise en place de honeypots.','Reconnaissance, password cracking and brute-force attacks in a test environment, plus honeypot deployment.'), t:['Kali','Nmap','Hydra','Hashcat']},
+  {ic:'i-phone', fr:'Application Android de rendez-vous', en:'Android booking app', ctx:T('Projet d\'école · ESAIP','School project · ESAIP'),
+   d:T('Application de gestion de rendez-vous pour salons de coiffure.','Appointment management app for hair salons.'), t:['Android Studio','Java','UML']},
+  {ic:'i-web', fr:'Site web de type blog', en:'Blog website', ctx:T('Erasmus · VIZJA','Erasmus · VIZJA'),
+   d:T('Conception et mise en place d\'un blog en PHP avec base de données.','Designed and built a PHP blog backed by a database.'), t:['PHP','SQL','UX']},
+  {ic:'i-grid', fr:'Solveur « Gagne ton papa »', en:'"Gagne ton papa" solver', ctx:T('Licence · Univ. d\'Angers','Bachelor · Univ. of Angers'),
+   d:T('Programme Python qui résout le casse-tête « Gagne ton papa ».','Python program that solves the "Gagne ton papa" puzzle game.'), t:['Python','Algorithmique|Algorithms']}
+];
+const ghCard = GITHUB
+  ? '<a class="card pj" href="' + GITHUB + '" target="_blank" rel="noopener" style="color:inherit;text-decoration:none"><div class="head"><span class="tile">' + icon('i-git') + '</span><span class="ctx">GitHub</span></div><h3>' + T('Code source des projets','Project source code') + '</h3><p>' + T('Retrouvez mes dépôts et mes labs sur GitHub.','Find my repositories and labs on GitHub.') + '</p><ul class="tags"><li>github.com/ytarikk</li></ul></a>'
+  : '<div class="card pj gh"><div class="head"><span class="tile">' + icon('i-git') + '</span><span class="badge">' + T('En préparation','Coming soon') + '</span></div><h3>GitHub</h3><p>' + T('Les dépôts des projets et des labs sont en cours de mise en ligne.','Project and lab repositories are being published.') + '</p></div>';
+document.getElementById('projects').innerHTML = projects.map(p =>
+  '<article class="card pj"><div class="head"><span class="tile">' + icon(p.ic) + '</span><span class="ctx">' + p.ctx + '</span></div><h3>' + T(p.fr, p.en) + '</h3><p>' + p.d + '</p>' + tags(p.t) + '</article>').join('') + ghCard;
+if (GITHUB) document.getElementById('gh-row').innerHTML = '<span class="ri">' + icon('i-git') + '</span><span><span class="k">GitHub</span><a class="v" href="' + GITHUB + '" target="_blank" rel="noopener">' + GITHUB.replace(/^https?:\/\//,'') + '</a></span><span></span>';
+
+const item = e => '<li><span class="when">' + e.w + '</span><h3>' + e.h + '</h3><p class="org">' + e.o + '</p>' + (e.b ? '<ul>' + e.b.map(x => '<li>' + x + '</li>').join('') + '</ul>' : '') + '</li>';
+
+document.getElementById('edu').innerHTML = [
+  {w:'2025 – 2028', h:T('Diplôme d\'ingénieur en informatique','Engineering degree, Computer Science'), o:'ESAIP, École d\'Ingénieurs',
+   b:[T('Réseaux (programme CCNA 1 et 2), sécurité offensive (programme CEH)','Networking (CCNA 1 & 2 curriculum), offensive security (CEH curriculum)'),
+      T('Windows Server, virtualisation, DevOps (Git, Docker)','Windows Server, virtualisation, DevOps (Git, Docker)'),
+      T('Java, PHP/JS, Android, machine learning en Python','Java, PHP/JS, Android, machine learning in Python'),
+      T('Gestion de projet (Scrum, cycle en V), RSE (ISO 26000)','Project management (Scrum, V-model), CSR (ISO 26000)')]},
+  {w:T('févr. – juin 2026','Feb – Jun 2026'), h:T('Semestre Erasmus, informatique','Erasmus semester, Computer Science'), o:'Uniwersytet VIZJA, ' + T('Pologne','Poland'),
+   b:[T('Bases de données : Oracle, MariaDB, MongoDB, MySQL','Databases: Oracle, MariaDB, MongoDB, MySQL'),
+      T('Sécurité : honeypots, force brute avec Hydra en environnement de test','Security: honeypots, brute force with Hydra in a test environment'),
+      T('Web : PHP, UX, Spring Boot · cours en anglais','Web: PHP, UX, Spring Boot · taught in English')]},
+  {w:'2023 – 2025', h:T('Licence informatique','Bachelor\'s programme, Computer Science'), o:T('Faculté des sciences, Université d\'Angers','Faculty of Science, University of Angers'),
+   b:[T('C++, Java, Python · HTML/CSS, PHP, JavaScript, MySQL','C++, Java, Python · HTML/CSS, PHP, JavaScript, MySQL'),
+      T('UML, théorie des automates et langages formels, bases de Linux','UML, automata and formal language theory, Linux basics')]}
+].map(item).join('');
+
+document.getElementById('certs').innerHTML = [
+  {w:T('printemps 2027','spring 2027'), h:'Cisco CCNA', o:T('En préparation','In preparation')},
+  {w:T('printemps 2027','spring 2027'), h:'EC-Council CEH', o:T('En préparation','In preparation')},
+  {w:T('sept. 2026','Sept. 2026'), h:'TOEIC · 915/990', o:T('ETS · valide jusqu\'en sept. 2028','ETS · valid until Sept. 2028')},
+  {w:T('sept. 2026','Sept. 2026'), h:'MATLAB Onramp', o:'MathWorks'}
+].map(item).join('');
+
+document.getElementById('jobs').innerHTML = [
+  {w:T('juil. – août 2026','Jul – Aug 2026'), h:T('Opérateur de production agroalimentaire','Food production operator'), o:'Guillet, Groupe LDC',
+   b:[T('Application stricte des procédures de production, d\'hygiène et de sécurité','Strict application of production, hygiene and safety procedures'),
+      T('Contrôle qualité et travail en équipe pour tenir les cadences','Quality checks and teamwork to meet line targets')]},
+  {w:'2022 – 2025', h:T('Arbitre officiel de football','Official football referee'), o:T('Ligue de Football des Pays de la Loire','Pays de la Loire Football League'),
+   b:[T('Décisions rapides et impartiales sous forte pression','Fast, impartial decisions under strong pressure'),
+      T('Gestion des conflits et communication avec joueurs, entraîneurs et officiels','Conflict management and communication with players, coaches and officials'),
+      T('Gestion complète de chaque match, de l\'avant-match au rapport final','Full ownership of each match, from pre-match to final report')]},
+  {w:T('déc. 2019 – janv. 2020','Dec 2019 – Jan 2020'), h:T('Stage polyvalent en magasin','Retail internship'), o:'Zeeman, Angers',
+   b:[T('Accueil et conseil client, caisse, gestion des stocks et réassort','Customer service, checkout, stock management and restocking')]}
+].map(item).join('');
+
+document.getElementById('vol').innerHTML = [
+  {w:'2025 – 2026', h:T('Inclusion numérique et sensibilisation à la cybersécurité','Digital inclusion and cybersecurity awareness'), o:'Village Pierre Rabhi',
+   b:[T('Ateliers pour une dizaine de seniors, en deux groupes de niveau','Workshops for about ten seniors, in two level groups'),
+      T('Arnaques courantes : phishing par SMS et e-mail, faux appels de banque, faux sites','Common scams: SMS and e-mail phishing, fake bank calls, fake shops'),
+      T('Mots de passe solides, protection des données, initiation à l\'IA','Strong passwords, data protection, introduction to AI')]},
+  {w:'2025 – 2026', h:T('Soutien scolaire et animation jeunesse','Tutoring and youth activities'), o:'Maison pour Tous de Monplaisir',
+   b:[T('Accompagnement d\'une vingtaine d\'élèves, du primaire au collège','Supported around twenty pupils, from primary to middle school'),
+      T('Explications adaptées à chaque âge et niveau, animation d\'ateliers collectifs','Explanations adapted to each age and level, group workshops')]}
+].map(item).join('');
+
+const svg = document.getElementById('topo-svg');
+const box = document.getElementById('topo');
+let lang = 'fr';
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+const wrapTokens = (toks, max) => {
+  const lines = []; let cur = '';
+  for (const t of toks) { const n = cur ? cur + ' · ' + t : t; if (n.length > max && cur) { lines.push(cur); cur = t; } else cur = n; }
+  if (cur) lines.push(cur); return lines;
+};
+const draw = () => {
+  const W = box.clientWidth, H = box.clientHeight; if (!W || !H) return;
+  const pad = 4, gap = W < 520 ? 14 : 70;
+  const nw = Math.min(240, (W - 2 * pad - gap) / 2);
+  const cpl = Math.floor((nw - 30) / 7.4);
+  const nodes = domains.map(d => ({d, lines: wrapTokens(d.tools, cpl)}));
+  const nh = 62 + Math.max(...nodes.map(n => n.lines.length)) * 19 + 12;
+  const xs = [pad, W - pad - nw], ys = [pad, H - pad - nh];
+  const cx = W / 2, cy = H / 2, r = Math.max(0, Math.min(40, (H - 2 * pad - 2 * nh) / 2 - 14));
+  let s = '';
+  s += '<circle cx="' + cx + '" cy="' + cy + '" r="' + Math.min(W, H) * 0.42 + '" fill="none" stroke="rgba(255,255,255,.12)"/>';
+  nodes.forEach((n, i) => { const x = xs[i % 2] + nw / 2, y = ys[i < 2 ? 0 : 1] + nh / 2; s += '<line class="link" x1="' + cx + '" y1="' + cy + '" x2="' + x + '" y2="' + y + '"/>'; });
+  nodes.forEach((n, i) => {
+    const x = xs[i % 2], y = ys[i < 2 ? 0 : 1];
+    s += '<rect x="' + x + '" y="' + y + '" width="' + nw + '" height="' + nh + '" rx="14" fill="#1a3fd6" stroke="rgba(255,255,255,.3)"/>';
+    s += '<rect x="' + (x + 16) + '" y="' + (y + 16) + '" width="34" height="34" rx="9" fill="rgba(255,255,255,.16)"/>';
+    s += '<svg x="' + (x + 23) + '" y="' + (y + 23) + '" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><use href="#' + n.d.ic + '"/></svg>';
+    s += '<text x="' + (x + 60) + '" y="' + (y + 39) + '" font-size="' + (nw < 200 ? 14.5 : 16) + '" font-weight="600" fill="#fff" font-family="Space Grotesk, Inter, sans-serif">' + esc(lang === 'fr' ? n.d.fr : n.d.en) + '</text>';
+    n.lines.forEach((l, k) => { s += '<text x="' + (x + 16) + '" y="' + (y + 74 + k * 19) + '" font-size="13.5" fill="#cdd8ff">' + esc(l) + '</text>'; });
+  });
+  if (r > 16) {
+    s += '<circle cx="' + cx + '" cy="' + cy + '" r="' + (r + 10) + '" fill="rgba(255,255,255,.12)"/>';
+    s += '<circle cx="' + cx + '" cy="' + cy + '" r="' + r + '" fill="#fff"/>';
+    s += '<text x="' + cx + '" y="' + (cy + r * 0.2) + '" text-anchor="middle" font-size="' + Math.round(r * 0.56) + '" font-weight="700" fill="#0b2aa8" font-family="Space Grotesk, Inter, sans-serif">TY</text>';
+  }
+  svg.innerHTML = s;
+};
+const topoObserver = new ResizeObserver(draw);
+topoObserver.observe(box);
+
+const setLang = (l, save) => {
+  lang = l === 'en' ? 'en' : 'fr';
+  document.documentElement.dataset.lang = lang;
+  document.documentElement.lang = lang;
+  document.getElementById('btn-fr').setAttribute('aria-pressed', lang === 'fr');
+  document.getElementById('btn-en').setAttribute('aria-pressed', lang === 'en');
+  if (save) { try { localStorage.setItem('ty-lang', lang); } catch (e) {} if (location.hash === '#fr' || location.hash === '#en' || !location.hash) history.replaceState(null, '', '#' + lang); }
+  draw();
+};
+document.querySelectorAll('.lang button').forEach(b => b.addEventListener('click', () => setLang(b.dataset.set, true)));
+let start = 'fr';
+try { start = localStorage.getItem('ty-lang') || ((navigator.language || 'fr').toLowerCase().startsWith('fr') ? 'fr' : 'en'); } catch (e) {}
+if (location.hash === '#en' || location.hash === '#fr') start = location.hash.slice(1);
+setLang(start, false);
+window.addEventListener('hashchange', () => { if (location.hash === '#en' || location.hash === '#fr') setLang(location.hash.slice(1), false); });
+
+const cp = document.getElementById('copy');
+cp.addEventListener('click', () => {
+  const done = ok => { cp.innerHTML = ok ? T('Copié ✓','Copied ✓') : 'tarik.ysd@gmail.com'; setTimeout(() => { cp.innerHTML = T('Copier','Copy'); }, 2000); };
+  try { navigator.clipboard.writeText('tarik.ysd@gmail.com').then(() => done(true), () => done(false)); } catch (e) { done(false); }
+});
+}
+</script>
+</body>
+</html>
